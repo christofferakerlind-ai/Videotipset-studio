@@ -1,1 +1,2 @@
-Skapa ett publikt GitHub-repository. Ladda upp filerna i denna ZIP till roten. Settings > Pages > Deploy from a branch > main > / (root) > Save. Öppna adressen som GitHub visar. Chrome: meny > Lägg till på startskärmen. Mallarna är inbyggda från tidigare version. Appikonen är en separat enkel symbol, inte originalloggan. Bilder bearbetas lokalt.
+# Videotipset Studio v1.2
+Godkända mallar, direkt från referensbilden. Logotyper ingår i mallarna; ingen extra logotyp ritas. Mallarnas ursprungliga upplösning är 724 × 724.
