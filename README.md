@@ -1,1 +1,1 @@
-
+Skapa ett publikt GitHub-repository. Ladda upp filerna i denna ZIP till roten. Settings > Pages > Deploy from a branch > main > / (root) > Save. Öppna adressen som GitHub visar. Chrome: meny > Lägg till på startskärmen. Mallarna är inbyggda från tidigare version. Appikonen är en separat enkel symbol, inte originalloggan. Bilder bearbetas lokalt.
